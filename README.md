@@ -132,7 +132,7 @@ Kamran Khan
 MSc Business Intelligence & Digital Marketing
 Brunel University London
 
-Commercial Intelligence | Applied AI Engineering |
+Commercial Intelligence |
 Business Development | Autonomous Agent Systems
 
 ## Version
