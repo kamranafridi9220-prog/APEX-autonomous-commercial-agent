@@ -222,3 +222,14 @@ __marimo__/
 # APEX local database
 apex_memory.db
 apex_memory.db-*
+
+# Local files and credentials
+.env
+.env.*
+.streamlit/secrets.toml
+__pycache__/
+.pytest_cache/
+.venv/
+*.db
+*.db-*
+live_opportunities.json
