@@ -218,3 +218,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# APEX local database
+apex_memory.db
+apex_memory.db-*
